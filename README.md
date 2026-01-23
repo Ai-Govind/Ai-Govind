@@ -18,11 +18,10 @@
 
 I'm not just a developer—I'm a **problem solver** who believes that AI isn't here to replace humans, but to amplify what we can achieve together.
 
-With **5+ years** of hands-on experience and a **BSc in Computer Science (First Division with Distinction)**, I've spent my career at the intersection of **artificial intelligence**, **web development**, and **data operations**—turning complex challenges into elegant, automated solutions.
+With **5+ years** of hands-on experience and a **BSc in Computer Science**, I've spent my career at the intersection of **artificial intelligence**, **web development**, and **data operations**—turning complex challenges into elegant, automated solutions.
 
 **What drives me?** The thrill of building something that didn't exist yesterday. Whether it's training AI models, architecting full-stack applications, or streamlining data workflows, I approach every project with precision, creativity, and an obsession for quality.
 
-📍 **Based in:** Kathmandu, Nepal  
 🎯 **Mission:** Building AI-powered tools that make life easier, one line of code at a time  
 🌍 **Open to:** Remote opportunities with innovative teams (especially UAE-based companies)
 
@@ -35,7 +34,8 @@ const govind = {
   expertise: {
     ai: ["Gemini AI", "OpenAI (GPT-4)", "Claude", "Grok", "Machine Learning"],
     development: ["Full Stack Web", "JavaScript", "PHP", "Python", "WordPress"],
-    data: ["Database Design", "Excel Automation", "Data Analysis", "MySQL"]
+    data: ["Database Design", "Excel Automation", "Data Analysis", "MySQL"],
+    security: ["Cybersecurity", "Ethical Hacking", "Security Analysis"]
   },
   
   track_record: {
@@ -58,7 +58,7 @@ const govind = {
 ## 💼 Professional Impact
 
 **🎓 Education**  
-BSc in Computer Science & IT | **82% (First Division with Distinction)**  
+BSc in Computer Science & IT  
 *Ramswarup Ramsagar Multiple Campus*
 
 **💡 Certifications**
@@ -147,7 +147,6 @@ The moment you stop learning is the moment you stop growing. I'm currently divin
 
 - 🧠 **Advanced Neural Networks & Deep Learning**
 - ☁️ **Cloud Architecture** (AWS, Google Cloud)
-- 🔐 **Cybersecurity & Ethical Hacking**
 - 📱 **Mobile Development** (React Native)
 
 ---
