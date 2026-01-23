@@ -1,17 +1,10 @@
 <div align="center">
 
-<!-- Professional AI Avatar Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=250&section=header&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=250&section=header&text=Govind&fontSize=80&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Building%20the%20Future%20with%20Intelligence&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=50&duration=2000&pause=500&color=667EEA&center=true&vCenter=true&width=600&height=100&lines=GOVIND;AI+ENGINEER;FULL+STACK+DEVELOPER" alt="Govind - AI Engineer" />
+<br>
 
-<img src="https://img.icons8.com/fluency/200/artificial-intelligence.png" alt="AI Icon" width="120" height="120"/>
-
-</div>
-
-<div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=700&lines=Transforming+Ideas+into+Intelligent+Solutions;5%2B+Years+%7C+AI+Expert+%7C+Full+Stack+Developer;Where+Artificial+Intelligence+Meets+Human+Creativity)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=700&lines=Transforming+Ideas+into+Intelligent+Solutions;5%2B+Years+%7C+AI+Expert+%7C+Full+Stack+Developer;Where+Artificial+Intelligence+Meets+Human+Creativity" alt="Typing SVG" /></a>
 
 </div>
 
@@ -107,23 +100,6 @@ BSc in Computer Science & IT | **82% (First Division with Distinction)**
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ai-Govind&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_radius=10&bg_color=0D1117&title_color=667eea&text_color=ffffff&icon_color=667eea"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ai-Govind&layout=compact&langs_count=8&theme=radical&border_radius=10&bg_color=0D1117&title_color=667eea&text_color=ffffff"/>
-
-</div>
-
-<div align="center">
-  
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ai-Govind&theme=radical&border_radius=10&background=0D1117&ring=667eea&fire=FF6B6B&currStreakLabel=667eea" alt="GitHub Streak"/>
-
-</div>
-
----
-
 ## 🎯 What I'm Working On
 
 I'm constantly pushing the boundaries between AI and practical applications. Right now, I'm focused on:
@@ -158,31 +134,8 @@ I'm always open to interesting conversations, collaboration opportunities, or ju
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govind-ai-expert)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:govind.ai.expert@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ai-govind)
 
-**📧 govind.ai.expert@gmail.com**  
 **🔗 [linkedin.com/in/govind-ai-expert](https://www.linkedin.com/in/govind-ai-expert)**
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  
-<img src="https://github-profile-trophy.vercel.app/?username=Ai-Govind&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ai-Govind&theme=react-dark&bg_color=0D1117&color=667eea&line=667eea&point=FF6B6B&area=true&hide_border=true" width="100%"/>
 
 </div>
 
