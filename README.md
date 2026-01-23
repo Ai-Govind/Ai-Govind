@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Govind&fontSize=80&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Building%20the%20Future%20with%20Intelligence&descAlignY=55&descSize=20" width="100%"/>
+<!-- Professional AI Avatar Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=250&section=header&animation=fadeIn" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=50&duration=2000&pause=500&color=667EEA&center=true&vCenter=true&width=600&height=100&lines=GOVIND;AI+ENGINEER;FULL+STACK+DEVELOPER" alt="Govind - AI Engineer" />
+
+<img src="https://img.icons8.com/fluency/200/artificial-intelligence.png" alt="AI Icon" width="120" height="120"/>
 
 </div>
 
@@ -106,14 +111,14 @@ BSc in Computer Science & IT | **82% (First Division with Distinction)**
 
 <div align="center">
   
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ai-govind&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_radius=10&bg_color=0D1117&title_color=667eea&text_color=ffffff&icon_color=667eea"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ai-govind&layout=compact&langs_count=8&theme=radical&border_radius=10&bg_color=0D1117&title_color=667eea&text_color=ffffff"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ai-Govind&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_radius=10&bg_color=0D1117&title_color=667eea&text_color=ffffff&icon_color=667eea"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ai-Govind&layout=compact&langs_count=8&theme=radical&border_radius=10&bg_color=0D1117&title_color=667eea&text_color=ffffff"/>
 
 </div>
 
 <div align="center">
   
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ai-govind&theme=radical&border_radius=10&background=0D1117&ring=667eea&fire=FF6B6B&currStreakLabel=667eea" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ai-Govind&theme=radical&border_radius=10&background=0D1117&ring=667eea&fire=FF6B6B&currStreakLabel=667eea" alt="GitHub Streak"/>
 
 </div>
 
@@ -167,7 +172,7 @@ I'm always open to interesting conversations, collaboration opportunities, or ju
 
 <div align="center">
   
-<img src="https://github-profile-trophy.vercel.app/?username=ai-govind&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Ai-Govind&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies"/>
 
 </div>
 
@@ -177,7 +182,7 @@ I'm always open to interesting conversations, collaboration opportunities, or ju
 
 <div align="center">
   
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ai-govind&theme=react-dark&bg_color=0D1117&color=667eea&line=667eea&point=FF6B6B&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ai-Govind&theme=react-dark&bg_color=0D1117&color=667eea&line=667eea&point=FF6B6B&area=true&hide_border=true" width="100%"/>
 
 </div>
 
@@ -206,7 +211,7 @@ The moment you stop learning is the moment you stop growing. I'm currently divin
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=ai-govind&color=667eea&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=Ai-Govind&color=667eea&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
