@@ -58,10 +58,10 @@ const govind = {
 ## 💼 Professional Impact
 
 **🎓 Education**  
-BSc in Computer Science & IT  
-*Ramswarup Ramsagar Multiple Campus*
+BSc in Computer Science & IT
 
 **💡 Certifications**
+- Cybersecurity & Ethical Hacking Expert (Udemy, 2024)
 - AI & Machine Learning (Udemy, 2023)
 - Full Stack Web Development (Udemy, 2021)
 - Digital Marketing & SEO (Skillshare, 2021)
