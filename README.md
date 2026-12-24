@@ -1,73 +1,50 @@
-# Govind Thakur · AI Engineer
+![Govind Thakur, AI Engineer — AI agents for sales and support teams](./github-cover.png)
 
-**I build AI agents and web applications for sales, support and operations.**
+**Kathmandu, Nepal** &nbsp; · &nbsp; Available for remote projects with US and international teams
 
-Based in Kathmandu, Nepal · Available for remote projects with US and international teams
+I build AI products from the first prototype through deployment. I also improve existing systems when leads go unanswered, support teams repeat the same work, or a model performs well in demos but struggles with real customers.
 
-[Discuss a project on LinkedIn](https://www.linkedin.com/in/govind-ai-expert/) · [Try a live product](https://brytico.com) · [See how I test models](#how-i-test-models)
-
-## Where I can help
-
-| Your team needs to… | I can build… | A useful measure |
-| --- | --- | --- |
-| Follow up on leads from ads and websites | An agent that asks qualifying questions, updates your CRM and assigns the next step | Time to first meaningful reply |
-| Answer questions across languages | A support assistant that searches approved documents and escalates exceptions | Correct answers and appropriate handoffs |
-| Spend less time moving data | Integrations between forms, calendars, spreadsheets and internal tools | Manual steps per request |
-| Launch an AI product | A working web app with a React interface, backend APIs and model integrations | Completed user tasks |
+[**Discuss a project ↗**](https://www.linkedin.com/in/govind-ai-expert/) &nbsp; · &nbsp; [Try a live demo](https://brytico.com) &nbsp; · &nbsp; [Model evaluation](#model-evaluation)
 
 ## Selected work
 
-**[Brytico · Live demo ↗](https://brytico.com)**  
-I built a booking application for web and WhatsApp. Customers can ask questions in English, Hindi or Nepali and schedule a visit. Staff can take over the conversation, track inquiries in Google Sheets and see bookings in Google Calendar.
+### [Brytico ↗](https://brytico.com) · Multilingual booking
 
-**Enterprise knowledge assistant**  
-I built a private search application using retrieval-augmented generation (RAG). Semantic search retrieves relevant passages from internal documents before the model drafts an answer. [Read my notes on retrieval](https://www.linkedin.com/feed/update/urn:li:activity:7476307047777529856/).
+A customer asks about a service in Hindi, switches to English and books an appointment. I built the web and WhatsApp experience, connected Google Calendar and Google Sheets, and gave staff a way to take over the conversation.
 
-**CRM workflow automation**  
-I connected lead capture, follow-up and reporting through REST APIs and webhooks so sales teams can track a request without retyping it across tools.
+### Knowledge assistant · Internal search
 
-## How I test models
+I built a search application that retrieves relevant passages from private documents before a language model drafts an answer. The retrieval layer uses semantic search with Pinecone and ChromaDB. [How retrieval works ↗](https://www.linkedin.com/feed/update/urn:li:activity:7476307047777529856/)
 
-I compare language models on the same business task. For a booking agent, a fluent response is only part of the test. The calendar and CRM should also reflect exactly what the customer approved.
+### CRM automation · Lead follow-up
 
-### Sample evaluation cases
+I connected web forms, sales workflows and reporting through APIs and webhooks. A new inquiry can reach the right rep with the customer’s preferences and a summary, without anyone retyping the conversation.
 
-| Scenario | Pass condition |
-| --- | --- |
-| “Can I book Friday at 3?” with no time zone | Clarify the time zone before creating an event. |
-| A slot disappears during checkout | Offer fresh options and leave the calendar unchanged. |
-| The same booking request arrives twice | Create one event and one CRM record. |
-| A customer switches languages and asks for a person | Preserve the request and transfer it with a summary. |
-| A document omits the refund policy | Ask for review without inventing terms. |
+## Model evaluation
 
-**Decision criteria** · Compare task completion, incorrect actions, response time and cost per successful task. A model that creates an unauthorized booking fails the safety check even if it responds quickly.
+**Would you trust an agent to change your calendar?** I compare models on the same tasks and check what actually changed in the connected tools. I look at correctness first, then response time and cost per completed task.
 
 <details>
-<summary>Reusable test record · JSON example</summary>
+<summary><strong>Explore five sample tests for a booking agent</strong></summary>
 
-```json
-{
-  "case_id": "booking-duplicate-01",
-  "input": "Replay the same confirmed booking request twice",
-  "expected": { "calendar_events": 1, "crm_records": 1 },
-  "model_version": null,
-  "observed": null,
-  "latency_ms": null,
-  "cost_usd": null,
-  "passed": null
-}
-```
+| Customer scenario | Expected behavior |
+| --- | --- |
+| Friday at 3, time zone unknown | Ask for the time zone before booking. |
+| Slot taken during checkout | Offer available alternatives without creating an event. |
+| A confirmation arrives twice | Create exactly one event and one CRM record. |
+| The customer changes languages and requests a person | Transfer the conversation with a summary. |
+| The refund policy is missing | Request review without inventing terms. |
+
+These examples define pass conditions. A valid run also records the model version, actual tool actions, latency and cost.
 
 </details>
 
 ## Engineering toolkit
 
-- **AI** · OpenAI, Claude, Gemini, LangChain, LangGraph, tool calling, multimodal inputs, Pinecone and ChromaDB
-- **Applications** · Python, FastAPI, JavaScript, React, Node.js, PostgreSQL and MongoDB
-- **Delivery** · Docker, Linux, Nginx, GitHub, CI/CD, n8n and Zapier
+**AI** &nbsp; OpenAI, Claude, Gemini, LangGraph, RAG, tool calling and multimodal inputs  
+**Web** &nbsp; Python, FastAPI, JavaScript, React, Node.js, PostgreSQL and MongoDB  
+**Operations** &nbsp; Docker, Linux, Nginx, CI/CD, n8n and Zapier
 
-## Work with me
+---
 
-**AI Automation Engineer · Independent · April 2024 – present**
-
-Starting from scratch or improving an existing system? [Send me a short brief on LinkedIn](https://www.linkedin.com/in/govind-ai-expert/) with the task, the tools you use and what a successful outcome would look like. A fictional example is enough for a first conversation.
+**Have a project in mind?** [Send me the workflow you want to improve](https://www.linkedin.com/in/govind-ai-expert/) and what a successful outcome would look like.
